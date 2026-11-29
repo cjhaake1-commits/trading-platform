@@ -27,11 +27,11 @@
   "environment": "PAPER/PRACTICE/SIM/DEMO",
   "first_qualifying_post_boundary_trade": {
     "boundary_id": "22c8856a-c749-48d4-924b-5845f62e45f9",
-    "checked_at": "2026-11-29T22:38:46.141327+00:00",
+    "checked_at": "2026-11-29T22:40:51.338995+00:00",
     "qualified": false,
     "runtime_healthy": true
   },
-  "generated_at_utc": "2026-11-29T22:38:39.225124+00:00",
+  "generated_at_utc": "2026-11-29T22:40:45.474318+00:00",
   "git": {
     "branch": "bootstrap-paper-trading-core",
     "commit_sha": "29a5c4ae921081e0e2a6cea862563b88ef558814"
@@ -98,7 +98,7 @@
       ],
       "scope": "persisted state diagnostics, not provider balances or earned income"
     },
-    "checked_at": "2026-11-29T22:38:52.221113+00:00",
+    "checked_at": "2026-11-29T22:40:52.077476+00:00",
     "deployed": null,
     "equity": null,
     "evidence_layers": {
@@ -142,26 +142,26 @@
     "execution_evidence": {
       "latest_cycles": [
         {
-          "age_seconds": 32.326633,
-          "crypto_qualified": 0.0,
+          "age_seconds": 9.722103,
+          "crypto_qualified": 6.0,
           "cycle_fresh": true,
           "cycle_result": "OK",
-          "duplicate_count": null,
+          "duplicate_count": 6,
           "engine": "autonomous-paper-trading",
           "equity_qualified": 0.0,
           "forex_qualified": 0.0,
-          "observed_at": "2026-11-29T22:38:19.894480+00:00",
+          "observed_at": "2026-11-29T22:40:42.355373+00:00",
           "payload_valid": true,
           "provider_order_receipts_count": 0,
           "qualified": null,
-          "qualified_signals": 0.0,
-          "risk_rejection_count": null,
-          "sizing_skip_count": null,
-          "submission_failure_count": null,
+          "qualified_signals": 6.0,
+          "risk_rejection_count": 0,
+          "sizing_skip_count": 0,
+          "submission_failure_count": 0,
           "submitted": null
         },
         {
-          "age_seconds": 15.720531,
+          "age_seconds": 6.778197,
           "crypto_qualified": null,
           "cycle_fresh": true,
           "cycle_result": "OK",
@@ -169,7 +169,7 @@
           "engine": "oanda-fx-paper-trading",
           "equity_qualified": null,
           "forex_qualified": 2.0,
-          "observed_at": "2026-11-29T22:38:36.500582+00:00",
+          "observed_at": "2026-11-29T22:40:45.299279+00:00",
           "payload_valid": true,
           "provider_order_receipts_count": 0,
           "qualified": null,
@@ -180,7 +180,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 3.742529,
+          "age_seconds": 33.543927,
           "crypto_qualified": null,
           "cycle_fresh": true,
           "cycle_result": "OK",
@@ -188,7 +188,7 @@
           "engine": "alpaca-metals-paper-trading",
           "equity_qualified": null,
           "forex_qualified": null,
-          "observed_at": "2026-11-29T22:38:48.478584+00:00",
+          "observed_at": "2026-11-29T22:40:18.533549+00:00",
           "payload_valid": true,
           "provider_order_receipts_count": 0,
           "qualified": null,
@@ -199,7 +199,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 3.684049,
+          "age_seconds": 33.484136,
           "crypto_qualified": null,
           "cycle_fresh": true,
           "cycle_result": "OK",
@@ -207,7 +207,7 @@
           "engine": "saxo-international-paper-trading",
           "equity_qualified": null,
           "forex_qualified": null,
-          "observed_at": "2026-11-29T22:38:48.537064+00:00",
+          "observed_at": "2026-11-29T22:40:18.593340+00:00",
           "payload_valid": true,
           "provider_order_receipts_count": 0,
           "qualified": null,
@@ -312,7 +312,7 @@
     "fills_today": null,
     "first_qualifying_post_boundary_trade": {
       "boundary_id": "22c8856a-c749-48d4-924b-5845f62e45f9",
-      "checked_at": "2026-11-29T22:38:46.141327+00:00",
+      "checked_at": "2026-11-29T22:40:51.338995+00:00",
       "qualified": false,
       "runtime_healthy": true
     },
@@ -324,7 +324,7 @@
     "pending": null,
     "pillars": [
       {
-        "age_seconds": 15.584657,
+        "age_seconds": 135.44102,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -357,7 +357,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 15.584657,
+        "age_seconds": 135.44102,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -390,7 +390,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 15.584657,
+        "age_seconds": 135.44102,
         "authorized_capital": 1000.0,
         "available": 28.898000000000025,
         "deployed": 949.9207,
@@ -423,7 +423,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 15.584657,
+        "age_seconds": 135.44102,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -456,7 +456,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 15.584657,
+        "age_seconds": 135.44102,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -489,7 +489,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 15.584657,
+        "age_seconds": 135.44102,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -531,14 +531,14 @@
     "realized_today": null,
     "runtime": {
       "healthy": true,
-      "heartbeat_at": "2026-11-29T22:38:36.636456+00:00",
+      "heartbeat_at": "2026-11-29T22:40:45.473230+00:00",
       "heartbeat_fresh": true,
       "live_trading_enabled": false,
       "pillars": {
         "Crypto": {
           "active": true,
           "last_activity_at": [
-            "2026-11-29T22:38:24.369137+00:00"
+            "2026-11-29T22:40:29.322921+00:00"
           ],
           "reasons": [],
           "state": "SCANNING / NO EXECUTION PROOF"
@@ -546,7 +546,7 @@
         "Forex": {
           "active": true,
           "last_activity_at": [
-            "2026-11-29T22:38:36.500582+00:00"
+            "2026-11-29T22:40:45.299279+00:00"
           ],
           "reasons": [],
           "state": "SCANNING / NO EXECUTION PROOF"
@@ -554,7 +554,7 @@
         "International": {
           "active": true,
           "last_activity_at": [
-            "2026-11-29T22:38:48.537064+00:00"
+            "2026-11-29T22:40:05.505395+00:00"
           ],
           "reasons": [],
           "state": "SCANNING / NO EXECUTION PROOF"
@@ -562,8 +562,8 @@
         "Kalshi": {
           "active": true,
           "last_activity_at": [
-            "2026-11-29T22:38:34.103428+00:00",
-            "2026-11-29T22:38:26.907276+00:00"
+            "2026-11-29T22:40:38.383809+00:00",
+            "2026-11-29T22:40:33.118941+00:00"
           ],
           "reasons": [
             "RUNTIME_OR_PROVIDER_REJECTION",
@@ -574,7 +574,7 @@
         "Metals": {
           "active": true,
           "last_activity_at": [
-            "2026-11-29T22:38:48.478584+00:00"
+            "2026-11-29T22:40:05.417660+00:00"
           ],
           "reasons": [],
           "state": "SCANNING / NO EXECUTION PROOF"
@@ -582,7 +582,7 @@
         "Stocks": {
           "active": true,
           "last_activity_at": [
-            "2026-11-29T22:38:24.369137+00:00"
+            "2026-11-29T22:40:29.322921+00:00"
           ],
           "reasons": [],
           "state": "SCANNING / NO EXECUTION PROOF"
@@ -628,21 +628,21 @@
   "six_pillars": {
     "crypto": {
       "enabled": true,
-      "last_activity_at": "2026-11-29T22:38:19.894480+00:00",
+      "last_activity_at": "2026-11-29T22:40:29.322921+00:00",
       "last_error": null,
       "mode": "PAPER",
       "provider": "Alpaca Paper"
     },
     "forex": {
       "enabled": true,
-      "last_activity_at": "2026-11-29T22:38:31.143054+00:00",
+      "last_activity_at": "2026-11-29T22:40:45.299279+00:00",
       "last_error": null,
       "mode": "PRACTICE",
       "provider": "OANDA Practice"
     },
     "international": {
       "enabled": true,
-      "last_activity_at": "2026-11-29T22:38:38.619200+00:00",
+      "last_activity_at": "2026-11-29T22:40:05.505395+00:00",
       "last_error": null,
       "mode": "SIM",
       "provider": "Saxo SIM"
@@ -658,9 +658,9 @@
         "settled_funds": -79.7627
       },
       "configured": true,
-      "cycle_count": 423454,
+      "cycle_count": 423467,
       "enabled": true,
-      "last_activity_at": "2026-11-29T22:38:26.907276+00:00",
+      "last_activity_at": "2026-11-29T22:40:33.118941+00:00",
       "last_error": "READY_TO_SUBMIT",
       "mode": "DEMO",
       "provider": "Kalshi DEMO",
@@ -674,9 +674,9 @@
         "provider_portfolio_value": 0
       },
       "configured": true,
-      "cycle_count": 709212,
+      "cycle_count": 709232,
       "enabled": true,
-      "last_activity_at": "2026-11-29T22:38:34.103428+00:00",
+      "last_activity_at": "2026-11-29T22:40:38.383809+00:00",
       "last_error": "INSUFFICIENT_SPREAD_OR_LIQUIDITY",
       "mode": "DEMO",
       "provider": "Kalshi DEMO",
@@ -686,14 +686,14 @@
     },
     "metals": {
       "enabled": true,
-      "last_activity_at": "2026-11-29T22:38:38.526636+00:00",
+      "last_activity_at": "2026-11-29T22:40:05.417660+00:00",
       "last_error": null,
       "mode": "PAPER",
       "provider": "Alpaca Paper"
     },
     "stocks": {
       "enabled": true,
-      "last_activity_at": "2026-11-29T22:38:19.894480+00:00",
+      "last_activity_at": "2026-11-29T22:40:29.322921+00:00",
       "last_error": null,
       "mode": "PAPER",
       "provider": "Alpaca Paper"
