@@ -98,7 +98,7 @@
       ],
       "scope": "persisted state diagnostics, not provider balances or earned income"
     },
-    "checked_at": "2026-12-14T21:02:22.437842+00:00",
+    "checked_at": "2026-12-14T21:03:22.482205+00:00",
     "deployed": null,
     "equity": null,
     "evidence_layers": {
@@ -142,7 +142,7 @@
     "execution_evidence": {
       "latest_cycles": [
         {
-          "age_seconds": 22.174946,
+          "age_seconds": 82.219309,
           "crypto_qualified": 10.0,
           "cycle_fresh": true,
           "cycle_result": "OK",
@@ -161,7 +161,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 1.087678,
+          "age_seconds": 61.132041,
           "crypto_qualified": null,
           "cycle_fresh": true,
           "cycle_result": "OK",
@@ -180,15 +180,15 @@
           "submitted": true
         },
         {
-          "age_seconds": 4061.773479,
+          "age_seconds": 59.456537,
           "crypto_qualified": null,
-          "cycle_fresh": false,
-          "cycle_result": "ERROR",
+          "cycle_fresh": true,
+          "cycle_result": "OK",
           "duplicate_count": null,
           "engine": "alpaca-metals-paper-trading",
           "equity_qualified": null,
           "forex_qualified": null,
-          "observed_at": "2026-12-14T19:54:40.664363+00:00",
+          "observed_at": "2026-12-14T21:02:23.025668+00:00",
           "payload_valid": true,
           "provider_order_receipts_count": 0,
           "qualified": null,
@@ -199,15 +199,15 @@
           "submitted": null
         },
         {
-          "age_seconds": 4061.674533,
+          "age_seconds": 59.362432,
           "crypto_qualified": null,
-          "cycle_fresh": false,
+          "cycle_fresh": true,
           "cycle_result": "OK",
           "duplicate_count": null,
           "engine": "saxo-international-paper-trading",
           "equity_qualified": null,
           "forex_qualified": null,
-          "observed_at": "2026-12-14T19:54:40.763309+00:00",
+          "observed_at": "2026-12-14T21:02:23.119773+00:00",
           "payload_valid": true,
           "provider_order_receipts_count": 0,
           "qualified": null,
@@ -337,7 +337,7 @@
     "pending": null,
     "pillars": [
       {
-        "age_seconds": 79.409855,
+        "age_seconds": 139.454218,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -370,7 +370,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 79.409855,
+        "age_seconds": 139.454218,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -403,7 +403,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 79.409855,
+        "age_seconds": 139.454218,
         "authorized_capital": 1000.0,
         "available": 156.8533,
         "deployed": 946.5225,
@@ -436,7 +436,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 79.409855,
+        "age_seconds": 139.454218,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -469,7 +469,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 79.409855,
+        "age_seconds": 139.454218,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -502,7 +502,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 79.409855,
+        "age_seconds": 139.454218,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -565,12 +565,12 @@
           "state": "SCANNING / NO EXECUTION PROOF"
         },
         "International": {
-          "active": false,
+          "active": true,
           "last_activity_at": [
-            "2026-12-14T19:39:17.540725+00:00"
+            "2026-12-14T21:02:23.119773+00:00"
           ],
           "reasons": [],
-          "state": "DISABLED / NO RECENT CYCLE"
+          "state": "SCANNING / NO EXECUTION PROOF"
         },
         "Kalshi": {
           "active": true,
@@ -585,14 +585,12 @@
           "state": "ACTIVE / BLOCKED OR DEGRADED"
         },
         "Metals": {
-          "active": false,
+          "active": true,
           "last_activity_at": [
-            "2026-12-14T19:39:17.473508+00:00"
+            "2026-12-14T21:02:23.025668+00:00"
           ],
-          "reasons": [
-            "RUNTIME_OR_PROVIDER_REJECTION"
-          ],
-          "state": "DISABLED / NO RECENT CYCLE"
+          "reasons": [],
+          "state": "SCANNING / NO EXECUTION PROOF"
         },
         "Stocks": {
           "active": true,
