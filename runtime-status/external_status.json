@@ -92,13 +92,13 @@
           "daily_pnl": -438.98277214179166,
           "equity": 5561.017227858204,
           "peak_equity": 6000.0,
-          "updated_at": "2026-12-15T12:05:28.802997+00:00",
+          "updated_at": "2026-12-15T12:06:29.563586+00:00",
           "weekly_pnl": -438.98277214179166
         }
       ],
       "scope": "persisted state diagnostics, not provider balances or earned income"
     },
-    "checked_at": "2026-12-15T12:05:36.647604+00:00",
+    "checked_at": "2026-12-15T12:06:36.616310+00:00",
     "deployed": null,
     "equity": null,
     "evidence_layers": {
@@ -142,7 +142,7 @@
     "execution_evidence": {
       "latest_cycles": [
         {
-          "age_seconds": 34.462824,
+          "age_seconds": 94.43153,
           "crypto_qualified": null,
           "cycle_fresh": true,
           "cycle_result": "OK",
@@ -161,15 +161,15 @@
           "submitted": null
         },
         {
-          "age_seconds": 26097.413562,
+          "age_seconds": 2.046933,
           "crypto_qualified": null,
-          "cycle_fresh": false,
+          "cycle_fresh": true,
           "cycle_result": "ERROR",
           "duplicate_count": null,
           "engine": "oanda-fx-paper-trading",
           "equity_qualified": null,
           "forex_qualified": null,
-          "observed_at": "2026-12-15T04:50:39.234042+00:00",
+          "observed_at": "2026-12-15T12:06:34.569377+00:00",
           "payload_valid": true,
           "provider_order_receipts_count": 0,
           "qualified": null,
@@ -180,7 +180,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 26064.511716,
+          "age_seconds": 26124.480422,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -199,7 +199,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 26064.410348,
+          "age_seconds": 26124.379054,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -245,7 +245,7 @@
     "pending": null,
     "pillars": [
       {
-        "age_seconds": 146.531702,
+        "age_seconds": 206.500408,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -278,7 +278,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 146.531702,
+        "age_seconds": 206.500408,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -311,7 +311,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 146.531702,
+        "age_seconds": 206.500408,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -344,7 +344,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 146.531702,
+        "age_seconds": 206.500408,
         "authorized_capital": 1000.0,
         "available": 1000.0,
         "deployed": 0.0,
@@ -377,7 +377,7 @@
         "working_orders": 0.0
       },
       {
-        "age_seconds": 146.531702,
+        "age_seconds": 206.500408,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -410,7 +410,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 146.531702,
+        "age_seconds": 206.500408,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -451,7 +451,7 @@
     "realized_scope": "ledger reported realized today; fee completeness not established",
     "realized_today": null,
     "runtime": {
-      "healthy": true,
+      "healthy": false,
       "heartbeat_at": "2026-12-15T12:03:10.115902+00:00",
       "heartbeat_fresh": true,
       "live_trading_enabled": false,
@@ -465,12 +465,14 @@
           "state": "SCANNING / NO EXECUTION PROOF"
         },
         "Forex": {
-          "active": false,
+          "active": true,
           "last_activity_at": [
-            null
+            "2026-12-15T12:06:34.569377+00:00"
           ],
-          "reasons": [],
-          "state": "DISABLED / NO RECENT CYCLE"
+          "reasons": [
+            "RUNTIME_OR_PROVIDER_REJECTION"
+          ],
+          "state": "ACTIVE / BLOCKED OR DEGRADED"
         },
         "International": {
           "active": false,
