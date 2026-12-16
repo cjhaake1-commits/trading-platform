@@ -92,13 +92,13 @@
           "daily_pnl": -438.98277214179166,
           "equity": 5561.017227858204,
           "peak_equity": 6000.0,
-          "updated_at": "2026-12-16T22:10:08.491675+00:00",
+          "updated_at": "2026-12-16T22:17:11.932494+00:00",
           "weekly_pnl": -438.98277214179166
         }
       ],
       "scope": "persisted state diagnostics, not provider balances or earned income"
     },
-    "checked_at": "2026-12-16T22:16:18.542911+00:00",
+    "checked_at": "2026-12-16T22:17:19.014038+00:00",
     "deployed": null,
     "equity": null,
     "evidence_layers": {
@@ -142,7 +142,7 @@
     "execution_evidence": {
       "latest_cycles": [
         {
-          "age_seconds": 45.775195,
+          "age_seconds": 106.246322,
           "crypto_qualified": 10.0,
           "cycle_fresh": true,
           "cycle_result": "OK",
@@ -161,26 +161,26 @@
           "submitted": null
         },
         {
-          "age_seconds": 23541.822596,
+          "age_seconds": 7.076703,
           "crypto_qualified": null,
-          "cycle_fresh": false,
-          "cycle_result": "ERROR",
-          "duplicate_count": null,
+          "cycle_fresh": true,
+          "cycle_result": "OK",
+          "duplicate_count": 0,
           "engine": "oanda-fx-paper-trading",
           "equity_qualified": null,
-          "forex_qualified": null,
-          "observed_at": "2026-12-16T15:43:56.720315+00:00",
+          "forex_qualified": 7.0,
+          "observed_at": "2026-12-16T22:17:11.937335+00:00",
           "payload_valid": true,
           "provider_order_receipts_count": 0,
           "qualified": null,
           "qualified_signals": null,
-          "risk_rejection_count": null,
-          "sizing_skip_count": null,
-          "submission_failure_count": null,
+          "risk_rejection_count": 0,
+          "sizing_skip_count": 0,
+          "submission_failure_count": 0,
           "submitted": null
         },
         {
-          "age_seconds": 23971.476497,
+          "age_seconds": 24031.947624,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -199,7 +199,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 23971.38583,
+          "age_seconds": 24031.856957,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -272,7 +272,7 @@
     "pending": null,
     "pillars": [
       {
-        "age_seconds": 495.42568,
+        "age_seconds": 555.896807,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -305,7 +305,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 495.42568,
+        "age_seconds": 555.896807,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -338,7 +338,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 495.42568,
+        "age_seconds": 555.896807,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -371,7 +371,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 495.42568,
+        "age_seconds": 555.896807,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -404,7 +404,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 495.42568,
+        "age_seconds": 555.896807,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -437,7 +437,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 495.42568,
+        "age_seconds": 555.896807,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -494,7 +494,7 @@
         "Forex": {
           "active": false,
           "last_activity_at": [
-            null
+            "2026-12-16T22:17:11.937335+00:00"
           ],
           "reasons": [],
           "state": "STALE / UNKNOWN"
