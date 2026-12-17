@@ -42,50 +42,7 @@
     "available": null,
     "capital_policy": "income_6000_v1",
     "capital_state_diagnostics": {
-      "day_start_baselines": [
-        {
-          "equity_date": "2026-12-16",
-          "persisted_at": "2026-12-16T02:33:44.244002+00:00",
-          "pillar": "alpaca_crypto",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-16",
-          "persisted_at": "2026-12-16T02:33:44.240632+00:00",
-          "pillar": "alpaca_equities",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-16",
-          "persisted_at": "2026-12-16T02:33:44.249562+00:00",
-          "pillar": "alpaca_metals",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-16",
-          "persisted_at": "2026-12-16T02:33:44.252602+00:00",
-          "pillar": "ibkr_global",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-16",
-          "persisted_at": "2026-12-16T02:33:44.255484+00:00",
-          "pillar": "kalshi",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-16",
-          "persisted_at": "2026-12-16T02:33:44.246790+00:00",
-          "pillar": "oanda_fx",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        }
-      ],
+      "day_start_baselines": [],
       "portfolio_state": [
         {
           "cash": 5561.017227858204,
@@ -98,7 +55,7 @@
       ],
       "scope": "persisted state diagnostics, not provider balances or earned income"
     },
-    "checked_at": "2026-12-16T23:59:35.656967+00:00",
+    "checked_at": "2026-12-17T00:00:36.589490+00:00",
     "deployed": null,
     "equity": null,
     "evidence_layers": {
@@ -142,7 +99,7 @@
     "execution_evidence": {
       "latest_cycles": [
         {
-          "age_seconds": 5652.649998,
+          "age_seconds": 5713.582521,
           "crypto_qualified": 10.0,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -161,7 +118,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 5558.503757,
+          "age_seconds": 5619.43628,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -180,7 +137,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 6110.815739,
+          "age_seconds": 6171.748262,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -199,7 +156,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 6110.741954,
+          "age_seconds": 6171.674477,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -222,39 +179,12 @@
       "latest_cycles_unreadable_engines": [],
       "net_income_reason": "Cost-complete reconciled ownership and outcomes are required",
       "net_realized_income": null,
-      "observed_receipts_count": 2,
-      "provider_order_receipts_count": 2,
-      "receipts": [
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-16T02:38:34.746948+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "AUD/USD",
-          "observed_at": "2026-12-16T02:44:54.397518+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321589",
-          "quantity_reported": -18511.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-16T02:38:34.746948+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "GBP/USD",
-          "observed_at": "2026-12-16T02:44:54.397518+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321592",
-          "quantity_reported": -9252.0
-        }
-      ],
+      "observed_receipts_count": 0,
+      "provider_order_receipts_count": 0,
+      "receipts": [],
       "scope": "current UTC day engine receipts; not reconciled fills or income",
       "unreadable_engines": [],
-      "utc_date": "2026-12-16",
+      "utc_date": "2026-12-17",
       "window_complete": true
     },
     "fills_today": null,
@@ -272,7 +202,7 @@
     "pending": null,
     "pillars": [
       {
-        "age_seconds": 6110.629754,
+        "age_seconds": 6171.562277,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -305,7 +235,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 6110.629754,
+        "age_seconds": 6171.562277,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -338,7 +268,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 6110.629754,
+        "age_seconds": 6171.562277,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -371,7 +301,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 6110.629754,
+        "age_seconds": 6171.562277,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -404,7 +334,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 6110.629754,
+        "age_seconds": 6171.562277,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -437,7 +367,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 6110.629754,
+        "age_seconds": 6171.562277,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
