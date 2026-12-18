@@ -42,50 +42,7 @@
     "available": null,
     "capital_policy": "income_6000_v1",
     "capital_state_diagnostics": {
-      "day_start_baselines": [
-        {
-          "equity_date": "2026-12-17",
-          "persisted_at": "2026-12-17T04:49:04.511392+00:00",
-          "pillar": "alpaca_crypto",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-17",
-          "persisted_at": "2026-12-17T04:49:04.506604+00:00",
-          "pillar": "alpaca_equities",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-17",
-          "persisted_at": "2026-12-17T04:49:04.520604+00:00",
-          "pillar": "alpaca_metals",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-17",
-          "persisted_at": "2026-12-17T04:49:04.525489+00:00",
-          "pillar": "ibkr_global",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-17",
-          "persisted_at": "2026-12-17T04:49:04.529020+00:00",
-          "pillar": "kalshi",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        },
-        {
-          "equity_date": "2026-12-17",
-          "persisted_at": "2026-12-17T04:49:04.515540+00:00",
-          "pillar": "oanda_fx",
-          "source": "paper_allocation_cap_pending_provider_reconciliation",
-          "starting_economic_equity": 1000.0
-        }
-      ],
+      "day_start_baselines": [],
       "portfolio_state": [
         {
           "cash": 5561.017227858204,
@@ -98,7 +55,7 @@
       ],
       "scope": "persisted state diagnostics, not provider balances or earned income"
     },
-    "checked_at": "2026-12-17T23:59:08.179610+00:00",
+    "checked_at": "2026-12-18T00:00:08.520121+00:00",
     "deployed": null,
     "equity": null,
     "evidence_layers": {
@@ -142,7 +99,7 @@
     "execution_evidence": {
       "latest_cycles": [
         {
-          "age_seconds": 1450.110627,
+          "age_seconds": 1510.451138,
           "crypto_qualified": 7.0,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -161,7 +118,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 1201.38982,
+          "age_seconds": 1261.730331,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -180,7 +137,7 @@
           "submitted": true
         },
         {
-          "age_seconds": 1754.863283,
+          "age_seconds": 1815.203794,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -199,7 +156,7 @@
           "submitted": null
         },
         {
-          "age_seconds": 1754.749292,
+          "age_seconds": 1815.089803,
           "crypto_qualified": null,
           "cycle_fresh": false,
           "cycle_result": "OK",
@@ -222,169 +179,12 @@
       "latest_cycles_unreadable_engines": [],
       "net_income_reason": "Cost-complete reconciled ownership and outcomes are required",
       "net_realized_income": null,
-      "observed_receipts_count": 12,
-      "provider_order_receipts_count": 12,
-      "receipts": [
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T23:29:53.583792+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "EUR/JPY",
-          "observed_at": "2026-12-17T23:39:06.789790+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321664",
-          "quantity_reported": 11080.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T23:29:53.583792+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "NZD/USD",
-          "observed_at": "2026-12-17T23:39:06.789790+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321667",
-          "quantity_reported": -13297.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T23:29:53.583792+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "AUD/USD",
-          "observed_at": "2026-12-17T23:39:06.789790+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321670",
-          "quantity_reported": -4411.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T23:29:53.583792+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "USD/CAD",
-          "observed_at": "2026-12-17T23:39:06.789790+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321673",
-          "quantity_reported": -1137.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T23:29:53.583792+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "GBP/JPY",
-          "observed_at": "2026-12-17T23:39:06.789790+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321676",
-          "quantity_reported": 533.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T17:07:19.118732+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "NZD/USD",
-          "observed_at": "2026-12-17T17:13:45.763700+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321651",
-          "quantity_reported": 20.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T16:58:46.527381+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "GBP/USD",
-          "observed_at": "2026-12-17T17:08:32.365390+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321648",
-          "quantity_reported": 6175.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T16:50:57.731388+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "GBP/JPY",
-          "observed_at": "2026-12-17T16:58:09.973890+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321645",
-          "quantity_reported": 8686.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T16:33:03.715841+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "GBP/USD",
-          "observed_at": "2026-12-17T16:42:11.453859+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321636",
-          "quantity_reported": 5563.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T16:26:11.635850+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "GBP/JPY",
-          "observed_at": "2026-12-17T16:32:30.546395+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321633",
-          "quantity_reported": 9306.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T11:40:32.175735+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "GBP/USD",
-          "observed_at": "2026-12-17T11:50:00.021080+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321629",
-          "quantity_reported": 9299.0
-        },
-        {
-          "clean_forward_qualified": null,
-          "cycle_started_at": "2026-12-17T04:59:28.328096+00:00",
-          "engine": "oanda-fx-paper-trading",
-          "evidence_stage": "ENGINE_REPORTED_PROVIDER_ORDER_RECEIPT",
-          "fill_confirmed": null,
-          "instrument": "NZD/USD",
-          "observed_at": "2026-12-17T05:09:43.277334+00:00",
-          "pillar": "oanda_fx",
-          "platform_owned": null,
-          "provider_order_id": "321620",
-          "quantity_reported": -22357.0
-        }
-      ],
+      "observed_receipts_count": 0,
+      "provider_order_receipts_count": 0,
+      "receipts": [],
       "scope": "current UTC day engine receipts; not reconciled fills or income",
       "unreadable_engines": [],
-      "utc_date": "2026-12-17",
+      "utc_date": "2026-12-18",
       "window_complete": true
     },
     "fills_today": null,
@@ -402,7 +202,7 @@
     "pending": null,
     "pillars": [
       {
-        "age_seconds": 1754.595818,
+        "age_seconds": 1814.936329,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -435,7 +235,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 1754.595818,
+        "age_seconds": 1814.936329,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -468,7 +268,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 1754.595818,
+        "age_seconds": 1814.936329,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -501,7 +301,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 1754.595818,
+        "age_seconds": 1814.936329,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -534,7 +334,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 1754.595818,
+        "age_seconds": 1814.936329,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
@@ -567,7 +367,7 @@
         "working_orders": null
       },
       {
-        "age_seconds": 1754.595818,
+        "age_seconds": 1814.936329,
         "authorized_capital": 1000.0,
         "available": null,
         "deployed": null,
